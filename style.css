@@ -14,6 +14,7 @@ background: #191919;
   display: flex;
   justify-content: center;
   align-items: center;
+  margin: 0 auto;
   margin-top: 40px;
 
 }
@@ -23,7 +24,9 @@ background: #191919;
   display: flex;
   overflow: scroll;
   align-items: center;
-  
+  position: relative;
+  scroll-behavior: smooth; /* This creates the sliding animation */
+  white-space: nowrap;
 }
 
 .gallery .image-container{
@@ -40,7 +43,7 @@ background: #191919;
 .gallery .image-container img{
   width: 100%;
   filter: grayscale(100%);
-  transition: transfrom 0.5s;
+  transition: transfrom 0.3s ease;
 }
 
 .gallery::-webkit-scrollbar{
